@@ -15,7 +15,19 @@ import java.util.HashSet;
 import java.util.Set;
 
 @Entity
-@Table(name = "add_demands")
+@Table(
+        name = "add_demands",
+        uniqueConstraints = {
+                @UniqueConstraint(
+                        name = "uk_lob_demand",
+                        columnNames = {"lob_id", "demand_id"}
+                ),
+                @UniqueConstraint(
+                        name = "uk_rr_number",
+                        columnNames = {"rr_number"}
+                )
+        }
+)
 @Getter @Setter @ToString
 public class AddDemand extends BaseEntity {
 

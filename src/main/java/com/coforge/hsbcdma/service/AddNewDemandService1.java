@@ -556,6 +556,7 @@ public class AddNewDemandService1 {
                 .jobCategory(ref(d.getJobCategory()))
                 .contractType(ref(d.getContractType()))
                 .ctoolId(d.getCtoolId())
+                .subLob(ref(d.getSubLob()))
 //                .profileShared(trackerSummaries)
                 .build();
     }
