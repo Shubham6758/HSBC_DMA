@@ -71,6 +71,7 @@ public class GetAllDemandsResponse {
     private RefDTO jobCategory;
     private RefDTO contractType;
     private Long ctoolId;
+    private RefDTO subLob;
 
     public void computeDisplayDemandId() {
         String lobVal = (lob != null && lob.getName() != null) ? lob.getName() : "";
